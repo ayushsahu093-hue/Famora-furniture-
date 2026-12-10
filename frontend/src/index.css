@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Jost Variable", "Century Gothic", sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--foreground);
+  --color-popover: var(--card);
+  --color-popover-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--muted);
+  --color-secondary-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--muted);
+  --color-accent-foreground: var(--foreground);
+  --color-destructive: var(--color-red-600);
+  --color-border: var(--border);
+  --color-input: var(--border);
+  --color-ring: var(--muted-foreground);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+@layer base {
+  :root {
+    --background: var(--color-stone-100);
+    --foreground: var(--color-zinc-950);
+    --card: white;
+    --primary: var(--color-zinc-900);
+    --primary-foreground: var(--color-zinc-50);
+    --muted: var(--color-zinc-100);
+    --muted-foreground: var(--color-zinc-600);
+    --border: var(--color-zinc-200);
+    --radius: 0.5rem;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --background: var(--color-zinc-950);
+      --foreground: var(--color-zinc-50);
+      --card: var(--color-zinc-900);
+      --primary: var(--color-zinc-50);
+      --primary-foreground: var(--color-zinc-900);
+      --muted: var(--color-zinc-800);
+      --muted-foreground: var(--color-zinc-400);
+      --border: var(--color-zinc-800);
+    }
+  }
+
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+  }
+
+  button:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+  }
+}
