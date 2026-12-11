@@ -28,6 +28,15 @@ The component features a four-column visual layout with full-screen background i
 | Lucide React | Optional additional icons |
 | shadcn/ui | Component directory convention |
 
+🌐 Live Demo
+
+Explore Famora and experience the project in action.
+
+🔗 Live Website: 
+famorafurniture.netlify.app
+
+
+
 ## Project Structure
 
 Recommended folder structure:
