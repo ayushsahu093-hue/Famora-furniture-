@@ -32,8 +32,7 @@ The component features a four-column visual layout with full-screen background i
 
 Explore Famora and experience the project in action.
 
-🔗 Live Website: 
-famorafurniture.netlify.app
+🔗 Live Website: https://famorafurniture.netlify.app/
 
 
 
